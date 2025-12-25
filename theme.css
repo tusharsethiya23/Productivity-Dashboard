@@ -1,0 +1,57 @@
+:root{
+
+    /* color pallets */
+    --pri:#181C14;
+    --sec:#3C3D37;
+    --tri:#697565;
+    --quad:#ECDFCC;
+    --safe:rgb(39, 163, 39);
+    --myblue:rgb(25, 25, 194);
+    --myred:crimson;
+
+    /* padding */
+    --padding-xs:0.2rem;
+    --padding-sm:0.5rem;
+    --padding-md:1rem;
+    --padding-lg:1.5rem;
+    --padding-xl:2rem;
+    --padding-xxl:3rem;
+
+    /* gutter */
+    --gutter-sm:0.5rem;
+    --gutter-md:1rem;
+    --gutter-lg:1.5rem;
+    --gutter-xl:2rem;
+    --gutter-xxl:3rem;
+
+    /* font-sizes */
+    --text-sm:0.875rem;
+    --text-md:1rem;
+    --text-lg:1.125rem;
+    --text-xl:1.25rem;
+    --text-xxl:1.5rem;
+
+    /* border-radius */
+    --border-radius-sm:0.2rem;
+    --border-radius-md:0.25rem;
+    --border-radius-lg:0.3rem;
+    --border-radius-xl:0.4rem;
+    --border-radius-xxl:0.5rem;
+    --border-radius-3xl:1.3rem;
+}
+
+@font-face {
+    font-family: aeonik;
+    font-weight: 200;
+    src: url(./AeonikTRIAL-Light.otf);
+}
+@font-face {
+    font-family: aeonik;
+    font-weight: 500;
+    src: url(./AeonikTRIAL-Regular.otf);
+}
+@font-face {
+    font-family: aeonik;
+    font-weight: 700;
+    src: url(./AeonikTRIAL-Bold.otf);
+}

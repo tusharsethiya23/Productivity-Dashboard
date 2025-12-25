@@ -1,0 +1,660 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: aeonik;
+    color: var(--quad);
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    background-color: var(--pri);
+}
+
+.allCards {
+
+    padding: var(--padding-lg) var(--padding-xxl);
+    height: 100%;
+    position: absolute;
+
+
+}
+
+.allCards .features {
+    display: flex;
+    gap: var(--gutter-xl);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 265px;
+    height: 340px;
+    background-color: var(--tri);
+    border-radius: var(--border-radius-xxl);
+    overflow: hidden;
+    position: relative;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+.card:active {
+    scale: 0.97;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card h2 {
+    position: absolute;
+    bottom: 4%;
+    right: 4%;
+}
+
+.allElems {
+    width: 100%;
+    height: 100%;
+    background-color: var(--pri);
+    padding: 40px;
+    display: none;
+    position: absolute;
+}
+
+
+.allElems h1 {
+    font-size: 48px;
+}
+
+.allElems .closeBtn {
+    background-color: var(--myred);
+    border: none;
+    padding: var(--padding-sm) var(--padding-md);
+    font-size: 30px;
+    border-radius: var(--border-radius-lg);
+    position: absolute;
+    right: 3%;
+    top: 5%;
+    cursor: pointer;
+    transition: all 0.25 ease;
+}
+
+.allElems .closeBtn:active {
+    scale: 0.97;
+}
+
+.to-do .todoContainer {
+    margin-top: 2rem;
+    width: 100%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.to-do .todoContainer .addTask {
+    height: 100%;
+    width: 30%;
+    background-color: var(--sec);
+    border-radius: var(--border-radius-3xl);
+}
+
+.to-do .todoContainer .addTask form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: var(--padding-xl);
+    gap: var(--gutter-md);
+}
+
+.to-do .todoContainer .addTask input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: var(--padding-md) var(--padding-xl);
+    background-color: var(--pri);
+    color: var(--quad);
+    font-size: var(--text-xxl);
+    border-radius: var(--border-radius-xl);
+}
+
+.to-do .todoContainer .addTask textarea {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: var(--padding-md) var(--padding-xl);
+    background-color: var(--pri);
+    color: var(--quad);
+    font-size: var(--text-xxl);
+    border-radius: var(--border-radius-xl);
+    max-height: 200px;
+    min-height: 80px;
+}
+
+.to-do .todoContainer .addTask .checkImp {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    padding: var(--padding-sm);
+    gap: var(--gutter-md);
+}
+
+.addTask .checkImp input {
+    scale: 1.8;
+    cursor: pointer;
+}
+
+.addTask .checkImp label {
+    cursor: pointer;
+    white-space: nowrap;
+    font-size: var(--text-lg);
+}
+
+.to-do .todoContainer .addTask button {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: var(--padding-md) var(--padding-xl);
+    background-color: var(--myred);
+    cursor: pointer;
+    color: var(--quad);
+    font-size: var(--text-xxl);
+    border-radius: var(--border-radius-xl);
+    transition: 0.3s all ease;
+}
+
+.to-do .todoContainer .addTask button:active {
+    scale: 0.96;
+}
+
+.to-do .todoContainer .taskList {
+    width: 65%;
+    height: 100%;
+    background-color: var(--sec);
+    border-radius: var(--border-radius-3xl);
+    padding: var(--padding-lg);
+    display: flex;
+    flex-direction: column;
+    gap: var(--gutter-lg);
+    overflow-y: auto;
+
+}
+
+.to-do .todoContainer .taskList::-webkit-scrollbar {
+    display: none;
+}
+
+.to-do .todoContainer .taskList .task {
+    display: flex;
+    width: 100%;
+    background-color: var(--tri);
+    padding: var(--padding-md) var(--padding-lg);
+    border-radius: var(--border-radius-xl);
+    align-items: center;
+    justify-content: space-between;
+}
+
+.to-do .todoContainer .taskList .task h2 {
+    font-size: var(--text-xxl);
+    display: flex;
+    align-items: start;
+    gap: var(--gutter-md);
+}
+
+.taskList .task h2 span {
+    background-color: var(--myred);
+    font-size: 10px;
+    padding: 3px var(--padding-sm);
+    border-radius: var(--border-radius-3xl);
+}
+
+.task h2 span.true {
+    opacity: 1;
+}
+
+.task h2 span.false {
+    opacity: 0;
+}
+
+.to-do .todoContainer .taskList .task button {
+    padding: var(--padding-sm) var(--padding-md);
+    font-size: var(--text-xl);
+    background-color: var(--safe);
+    border: none;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: var(--border-radius-lg);
+    transition: all 0.3 ease;
+}
+
+.to-do .todoContainer .taskList .task button:active {
+    scale: 0.98;
+}
+
+.allElems .wholeDayPlanContainer {
+    width: 100%;
+    height: 85%;
+    background-color: var(--sec);
+    margin-top: 2.5rem;
+    border-radius: var(--border-radius-xxl);
+    padding: var(--padding-md);
+    overflow: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.allElems .wholeDayPlanContainer::-webkit-scrollbar {
+    display: none;
+}
+
+.allElems .wholeDayPlanContainer .time-plan {
+    width: 49.3%;
+    background-color: var(--pri);
+    border-radius: var(--border-radius-md);
+    padding: var(--padding-xs) var(--padding-lg);
+    padding-top: 20px;
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.wholeDayPlanContainer .time-plan p {
+    position: absolute;
+    top: 8%;
+    left: 1%;
+    font-size: var(--text-sm);
+    color: rgb(255, 191, 0);
+}
+
+.wholeDayPlanContainer .time-plan input {
+    border: none;
+    outline: none;
+    padding: var(--padding-md) var(--padding-lg);
+    font-size: var(--text-xxl);
+    background-color: var(--pri);
+}
+
+
+.allElems.motivational-page {
+    position: relative;
+}
+
+.motivational-page .motivational-container {
+    width: 80%;
+    height: 500px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.motivational-page .motivational-container::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 700px;
+    background: rgba(244, 184, 18, 0.927);
+    filter: blur(250px);
+    z-index: 8;
+}
+
+.motivational-container .motivation-box {
+    width: 800px;
+    background-color: rgb(255, 187, 0);
+    border-radius: var(--border-radius-3xl);
+    border: 1px solid black;
+    z-index: 10;
+    padding: var(--padding-md);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    position: relative;
+}
+
+.motivational-container .motivation-box img {
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    opacity: 0.30;
+}
+
+.motivational-container .motivation-box .motivation-1 {
+    background-color: var(--quad);
+    width: fit-content;
+    padding: var(--padding-md) var(--padding-lg);
+    border-radius: var(--border-radius-xxl);
+}
+
+.motivational-container .motivation-box .motivation-1 h2 {
+    color: var(--pri);
+}
+
+.motivation-box .motivation-2 {
+    padding: var(--padding-md);
+
+}
+
+.motivation-box .motivation-2 h2 {
+    color: var(--pri);
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.motivation-box .motivation-3 {
+    background-color: var(--quad);
+    width: fit-content;
+    align-self: flex-end;
+    padding: var(--padding-md) var(--padding-lg);
+    border-radius: var(--border-radius-xxl);
+}
+
+.motivation-box .motivation-3 h2 {
+    color: var(--pri);
+
+}
+
+.allElems.timer-page {
+    /* display: block; */
+    position: relative;
+}
+
+.allElems.timer-page h1 {
+    font-size: 3rem;
+}
+
+.allElems.timer-page .timer-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.allElems.timer-page .timer-box p {
+    font-weight: 700;
+    font-size: 8rem;
+}
+
+.allElems.timer-page .workOrBreak {
+    background-color: var(--safe);
+    width: fit-content;
+    padding: var(--padding-md) var(--padding-xl);
+    border-radius: var(--border-radius-xxl);
+    margin-top: 3rem;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    color: var(--quad);
+    font-size: var(--text-xxl);
+    font-weight: 700;
+}
+
+.allElems.timer-page .timer-box .timer-btns {
+    display: flex;
+    gap: var(--gutter-lg)
+}
+
+.timer-box .timer-btns button {
+    padding: var(--padding-sm) var(--padding-xl);
+    font-size: var(--text-xxl);
+    background-color: var(--sec);
+    border: none;
+    border-radius: var(--border-radius-lg);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 5px 5px 2px black;
+}
+
+.deactive {
+    pointer-events: none;
+}
+
+.timer-box .timer-btns button:active {
+    box-shadow: 0px 0px 2px black;
+    scale: 0.98;
+
+}
+
+
+.expenseTracker .expenseContainer{
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    margin-inline:auto;
+    gap: 1.8rem;
+}
+
+.expenseTracker .balanceCards{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap:var(--gutter-lg);
+    margin-top: 1.5rem;
+}
+
+.balanceCards .balCard{
+    width: 280px;
+    height: 220px;
+    background-color: var(--sec);
+    border-radius: var(--border-radius-xl);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.balanceCards .balCard p{
+    font-size: 1.2rem;
+}
+
+.balanceCards .salaryCard h1{
+    color: rgb(123, 255, 0);
+}
+.balanceCards .expenseCard h1{
+    color: crimson;
+}
+
+.balanceCards .leftBalanceCard h1{
+    color:rgb(0, 162, 255);
+}
+
+.expenseTracker .balanceInputs{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    border:1px solid white;
+    padding:var(--padding-md) ;
+    border-radius: var(--border-radius-xl);
+    gap:var(--gutter-sm)
+}
+
+.balanceInputs .transaction-div{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.balanceInputs .transaction-div input, .balanceInputs .transaction-div select, .balanceInputs .transaction-div button{
+    width: 190px;
+    padding: var(--padding-sm) var(--padding-md);
+    border-radius: var(--border-radius-xl) ;
+    color: white;
+    font-size: var(--text-lg);
+    border: 1px solid white;
+    outline: none;
+    cursor: pointer;
+    background-color: transparent;
+
+}  
+
+.balanceInputs .transaction-div button{
+    color:white;
+    background-color: rgb(6, 236, 6);
+    transition: all 0.2s ease;
+}
+
+.balanceInputs .transaction-div button:active{
+    scale: 0.98;
+}
+
+.balanceInputs .transaction-div select option{
+    background-color: black;
+    color:white;
+   
+}
+
+
+.expenseTracker .historyContainer{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid white;
+    padding:var(--padding-md) ;
+    border-radius: var(--border-radius-lg);
+    gap: var(--gutter-sm);
+}
+
+.expenseTracker .historyContainer>p{
+    font-size: var(--text-xxl);
+}
+
+
+.expenseTracker .historyContainer .transactionList{
+    border:1px solid white;
+    border-radius: var(--border-radius-xl);
+    display: flex;
+    flex-direction: column;
+    height: 110px;
+    overflow: auto;
+} 
+
+.expenseTracker .historyContainer .transactionList::-webkit-scrollbar{
+    display: none;
+}
+
+.historyContainer .transactionList .singleTransaction{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--border-radius-xxl) var(--padding-lg);
+    border-bottom: 1px solid white;
+}
+
+.historyContainer .transactionList .singleTransaction p.credited{
+    color:rgb(5, 212, 5);
+}
+
+.historyContainer .transactionList .singleTransaction p.debited{
+    color:crimson;
+}
+
+.historyContainer .transactionList .singleTransaction:last-child{
+    border:none;
+}
+
+
+.themeChangerContainer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--padding-sm) var(--padding-lg);
+    background-color: var(--tri);
+    border-radius: var(--border-radius-xl);
+    margin-bottom: var(--gutter-md);
+}
+
+.themeChangerContainer p {
+    font-size: var(--text-xl);
+}
+
+.themeChangerContainer button {
+    padding: 12px var(--padding-md);
+    cursor: pointer;
+    background-color: var(--quad);
+    color: var(--pri);
+    border: none;
+    border-radius: var(--border-radius-xl);
+    font-size: var(--text-md);
+    font-weight: 500;
+    transition: 0.2s all ease;
+
+}
+
+.themeChangerContainer button:active {
+    scale: 0.97;
+}
+
+.weatherWidget {
+    width: 100%;
+    height: 240px;
+    margin-bottom: 2rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: var(--border-radius-xxl);
+    padding: var(--padding-lg) var(--padding-xl);
+    display: flex;
+    justify-content: space-between;
+}
+
+.weatherWidget .leftWidget{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.weatherWidget .leftWidget #currentDate{
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.weatherWidget .leftWidget #currentTime{
+    font-size: 4rem;
+}
+
+.weatherWidget .leftWidget #city{
+    font-size: 2rem;
+}
+
+.weatherWidget .rightWidget{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.weatherWidget .rightWidget .rightTopWid h1{
+    font-size: 3rem;
+    font-weight: bolder;
+}
+
+.weatherWidget .rightWidget .rightTopWid p{
+    font-size: 1.5rem;
+}
+
+.weatherWidget .rightWidget .rightBottomWid{
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}

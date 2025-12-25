@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme.css">
+</head>
+
+<body>
+
+    <main>
+        <div class="allCards">
+
+            <div class="themeChangerContainer">
+                <p>Productivity Dashboard</p>
+                <button>Change Theme</button>
+            </div>
+
+            <div class="weatherWidget">
+                <div class="leftWidget">
+                    <div class="leftTop">
+                        <p id="currentDate">23 December, 2025</p>
+                        <h1 id="currentTime">Tuesday, 6:20:54 AM</h1>
+                    </div>
+                    <p id="city">Chhattisgarh</p>
+                </div>
+                <div class="rightWidget">
+
+                    <div class="rightTopWid">
+                        <h1 id="currentTemp">17°C</h1>
+                        <p id="rain">Light rain</p>
+                    </div>
+                    <div class="rightBottomWid">
+                        <p id="percipitaion">Percipitaion: 35%</p>
+                        <p id="humidity">Humidity: 35%</p>
+                        <p id="wind">Wind: 10km/h</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="features">
+                <div class="card" id="0">
+                    <img src="https://images.unsplash.com/photo-1642840205517-6eb1e2741f9c?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjMwfHwzZHxlbnwwfHwwfHx8MA%3D%3D"
+                        alt="">
+                    <h2>To Do List</h2>
+                </div>
+                <div class="card" id="1">
+                    <img src="https://images.unsplash.com/photo-1649060595823-3767136a8684?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDEyfHwzZHxlbnwwfHwwfHx8MA%3D%3D"
+                        alt="">
+                    <h2>Daily Planner</h2>
+                </div>
+                <div class="card" id="2">
+                    <img src="https://images.unsplash.com/photo-1651601787600-40ad979813ac?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTM0fHwzZHxlbnwwfHwwfHx8MA%3D%3D"
+                        alt="">
+                    <h2>Motivation</h2>
+                </div>
+                <div class="card" id="3">
+                    <img src="https://images.unsplash.com/photo-1616957348089-3814b5e9c5aa?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fHRpbWVyfGVufDB8fDB8fHww"
+                        alt="">
+                    <h2>Pomodoro Timer</h2>
+                </div>
+                <div class="card" id="4">
+                    <img src="https://plus.unsplash.com/premium_photo-1711136314731-8c3fe1831672?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTAxfHwzZHxlbnwwfHwwfHx8MA%3D%3D"
+                        alt="">
+                    <h2>Expense Tracker</h2>
+                </div>
+            </div>
+        </div>
+
+        <section class="allElems to-do" id="0">
+            <h1>Your Personalized Task List</h1>
+            <div class="todoContainer">
+                <div class="addTask">
+                    <form action=" ">
+                        <input type="text" placeholder="Enter Task" name="" id="taskInput">
+                        <textarea placeholder="Enter Details" name="" id="taskDetails"></textarea>
+                        <div class="checkImp">
+                            <input type="checkbox" id="impBox">
+                            <label for="impBox">Marks as important!!!</label>
+                        </div>
+                        <button id="addTaskBtn">Add Task</button>
+                    </form>
+                </div>
+                <div class="taskList">
+                </div>
+            </div>
+            <button class="closeBtn" id="0">close</button>
+        </section>
+
+        <section class="allElems daily-planner" id="1">
+            <h1>Plan Your Day To be More Productive</h1>
+            <button class="closeBtn" id="1">close</button>
+            <div id="planContainer" class="wholeDayPlanContainer">
+
+            </div>
+        </section>
+
+        <section class="allElems motivational-page" id="2">
+            <button class="closeBtn" id="2">close</button>
+            <div class="motivational-container">
+                <div class="motivation-box">
+                    <img src="./quotes.png" alt="">
+                    <div class="motivation-1">
+                        <h2>Quote of the Day</h2>
+                    </div>
+                    <div class="motivation-2">
+                        <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores molestias fugit minus
+                            debitis dolorem!</h2>
+                    </div>
+                    <div class="motivation-3">
+                        <h2>Tushar Sethiya</h2>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="allElems timer-page" id="3">
+            <h1>Study with ME !</h1>
+            <button class="closeBtn" id="3">close</button>
+            <p class="workOrBreak">
+                Work Time
+            </p>
+            <div class="timer-box">
+                <p>25 : 00</p>
+                <div class="timer-btns">
+                    <button class="start">Start</button>
+                    <button class="pause">Pause</button>
+                    <button class="reset">Reset</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="allElems expenseTracker" id="4">
+            <h1>Expense Tracker</h1>
+            <button class="closeBtn" id="4">close</button>
+
+            <div class="expenseContainer">
+                <div class="balanceCards">
+                    <div class=" balCard salaryCard">
+                        <p>Salary</p>
+                        <h1 id="totalAmount" >₹ 0</h1>
+                    </div>
+                    <div class=" balCard expenseCard">
+                        <p>Expense</p>
+                        <h1 id="expenseCost" >₹ 0</h1>
+                    </div>
+                    <div class=" balCard leftBalanceCard">
+                        <p>Total balance</p>
+                        <h1 id="leftBalance" class="leftBalance" >₹ 0</h1>
+                    </div>
+                </div>
+
+                <div class="balanceInputs">
+                    <div class="transaction-title">
+                        <p>Add Transactions</p>
+                    </div>
+                    <div class="transaction-div">
+                        <input id="amountName" type="text" placeholder="Title">
+                        <select name="Type" id="selectedType">
+                            <option value="type">Type</option>
+                            <option value="income">Income</option>
+                            <option value="expense">Expense</option>
+                        </select>
+                        <input type="number" name="" id="amount" placeholder="amount">
+                        <button id="addExpense" >Add</button>
+                    </div>
+                </div>
+
+                <div class="historyContainer">
+                    <p>Transaction History</p>
+
+                    <div class="transactionList">
+                      
+                    </div>
+
+                </div>
+            </div>
+
+
+        </section>
+    </main>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
